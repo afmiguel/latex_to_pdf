@@ -1,0 +1,10 @@
+[build]
+rustflags = [
+    "-C", "link-arg=-I/opt/homebrew/opt/harfbuzz/include",
+    "-C", "link-arg=-I/opt/homebrew/opt/graphite2/include",
+]
+
+[env]
+PKG_CONFIG_PATH = { value = "/opt/homebrew/opt/icu4c@77/lib/pkgconfig:/opt/homebrew/opt/harfbuzz/lib/pkgconfig:/opt/homebrew/opt/graphite2/lib/pkgconfig", force = true }
+CXXFLAGS = { value = "-I/opt/homebrew/opt/harfbuzz/include -I/opt/homebrew/opt/graphite2/include -std=c++17", force = true }
+CFLAGS = { value = "-I/opt/homebrew/opt/harfbuzz/include -I/opt/homebrew/opt/graphite2/include", force = true }

@@ -1,0 +1,7 @@
+[package]
+name = "latex_to_pdf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tectonic = { version = "0.15.0", features = ["external-harfbuzz"] }
